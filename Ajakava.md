@@ -1,0 +1,49 @@
+**1. (15.02.2015)**
+
+   - Meeskonna loomine ja projekti valimine
+
+   - Rakenduse koodirepositooriumi üles seadmine
+
+   - Prototüüp
+
+   - Projekti kirjeldus
+
+**2. (02.03.2015)**
+
+   - Projektiplaan
+
+   - Rakenduse ülesseadmine testkeskkonda 
+
+   - Serveri osa loomine
+
+   - Kliendi osa alustamine (home page)
+
+   - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
+     esitamine, Andmete surumine
+
+   - autentimine (Google Account)
+
+**3.  (15.03.2015)**
+
+
+   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine)
+
+   - AJAX kasutamine
+
+   - Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+
+   - Päringute arvu ja mahu piiramine 
+
+**4.  (05.04.2015)**
+
+   - AJAX viited (bookmarks)
+
+   - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
+
+   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
+
+   - Uudiste poraal loomine ja teavitamise seadmine
+
+   - Kasutaja kontot loomine
+
+
