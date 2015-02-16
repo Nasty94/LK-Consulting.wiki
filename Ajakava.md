@@ -48,11 +48,18 @@
 
 **5.  (26.04.2015)**
 
+   - POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
+
+   - Veebilehitseja edasi-tagasi nuppude tugi
+
    - veebirakenduse töö optimeerimine
 
    - disaini täiendamine
 
 **6.  (10.05.2015)**
+   - põhifunktsionalsus
+
+   - URI-de korrektne kasutamine 
 
    - automaattestid
 
@@ -61,5 +68,8 @@
 **7. (24.05.2015)**
 
    - verifitseerimine
+ 
+   - Aknasuuruste tugi
 
+   - Veebilehitsejate tugi
 
