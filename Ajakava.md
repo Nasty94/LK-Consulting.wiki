@@ -73,5 +73,5 @@
 
    - Veebilehitsejate tugi
 
-NB! vt. tööjotuse detailid, tiimi liikmete rollid jne 
+NB! vt. tööjotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
