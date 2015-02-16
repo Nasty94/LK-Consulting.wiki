@@ -46,4 +46,20 @@
 
    - Kasutaja kontot loomine
 
+**5.  (26.04.2015)**
+
+   - veebirakenduse töö optimeerimine
+
+   - disaini täiendamine
+
+**6.  (10.05.2015)**
+
+   - automaattestid
+
+   - jõudlustestid
+
+**7. (24.05.2015)**
+
+   - verifitseerimine
+
 
