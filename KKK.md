@@ -3,8 +3,7 @@
    **Vastus:** PHP, HTML, CSS, Javascript, AJAX, MySQL
 
 
-**2. Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega   **
-   **meeskonnas? **
+**2. Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad? Kes tegeleb millega   meeskonnas? **
 
    **Vastus:** Iga etappi alguses jaotame ülesanded võrdselt (iga tiimi liikme järdi soovidel).
 
