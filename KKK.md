@@ -25,7 +25,6 @@
    **Vastus:**
    
 
-**6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt **
-   **50 punkti. **
+**6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.**
 
    **Vastus:** vt. [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/Ajakava)
