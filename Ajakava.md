@@ -1,77 +1,93 @@
 **1. (15.02.2015)**
 
-   - Meeskonna loomine ja projekti valimine
+   - Meeskonna loomine ja projekti valimine 1p.
 
-   - Rakenduse koodirepositooriumi üles seadmine
+   - Rakenduse koodirepositooriumi üles seadmine 1p.
 
-   - Prototüüp
+   - Prototüüp 1p.
 
-   - Projekti kirjeldus
+   - Projekti kirjeldus 1p.
+
+kokku: 4p.
 
 **2. (02.03.2015)**
 
-   - Projektiplaan
+   - Projektiplaan 1p.
 
-   - Rakenduse ülesseadmine testkeskkonda 
+   - Rakenduse ülesseadmine testkeskkonda 1p.
 
-   - Serveri osa loomine
+   - Serveri osa loomine (PHP) 1p.
 
-   - Kliendi osa alustamine (home page)
+   - Kliendi osa alustamine (home page) 1p. (HTML, CSS)
 
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
-     esitamine, Andmete surumine
+     esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6
 
-   - Autentimine (Google Account)
+   - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4
 
+kokku: 10p.
 **3.  (15.03.2015)**
 
 
-   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine)
+   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p.
 
-   - AJAX kasutamine
+   - AJAX kasutamine 1*(1+0.2(4-3)) = 1.2
 
-   - Võrguühenduseta kasutatav vähemalt osa funktsionaalsust
+   - Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  1*(1+0.2(4-3)) = 1.2
 
-   - Päringute arvu ja mahu piiramine 
+   - Päringute arvu ja mahu piiramine  1*(1+0.2(4-3)) = 1.2
+
+kokku: 4.6
 
 **4.  (05.04.2015)**
 
-   - AJAX viited (bookmarks)
+   - AJAX viited (bookmarks) 1*(1+0.2(4-4)) = 1p.
 
    - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
+     1*(1+0.2(4-4)) = 1p.
 
-   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
+   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 1*(1+0.2(4-4)) = 1.0
 
-   - Uudiste poraal loomine ja teavitamise seadmine
+   - Uudiste poraal loomine ja teavitamise seadmine 1p.
 
-   - Kasutaja kontot loomine
+   - Kasutaja kontot loomine 1p.
+
+kokku: 5p.
 
 **5.  (26.04.2015)**
 
-   - POST, GET, PUT, HEAD jt. käskude korrektne kasutamine
+   - POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
 
-   - Veebilehitseja edasi-tagasi nuppude tugi
+   - Veebilehitseja edasi-tagasi nuppude tugi 2p.
 
-   - veebirakenduse töö optimeerimine
+   - veebirakenduse töö optimeerimine 1p.
 
-   - Disaini täiendamine
+   - Disaini täiendamine 1p.
+
+kokku: 5p.
 
 **6.  (10.05.2015)**
-   - Põhifunktsionalsus
+   - Põhifunktsionalsus 1p.
 
-   - URI-de korrektne kasutamine 
+   - URI-de korrektne kasutamine 1p.
 
-   - Automaattestid
+   - Automaattestid 1p.
 
-   - Jõudlustestid
+   - Jõudlustestid 1p.
+
+kokku: 4p.
 
 **7. (24.05.2015)**
 
-   - Verifitseerimine
+   - Verifitseerimine 1p.
  
-   - Aknasuuruste tugi
+   - Aknasuuruste tugi 2p.
 
-   - Veebilehitsejate tugi
+   - Veebilehitsejate tugi 2p.
+
+kokku: 5p.
+
+KOKKU: 37.6p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
