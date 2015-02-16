@@ -21,7 +21,7 @@
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
      esitamine, Andmete surumine
 
-   - autentimine (Google Account)
+   - Autentimine (Google Account)
 
 **3.  (15.03.2015)**
 
@@ -54,22 +54,24 @@
 
    - veebirakenduse töö optimeerimine
 
-   - disaini täiendamine
+   - Disaini täiendamine
 
 **6.  (10.05.2015)**
-   - põhifunktsionalsus
+   - Põhifunktsionalsus
 
    - URI-de korrektne kasutamine 
 
-   - automaattestid
+   - Automaattestid
 
-   - jõudlustestid
+   - Jõudlustestid
 
 **7. (24.05.2015)**
 
-   - verifitseerimine
+   - Verifitseerimine
  
    - Aknasuuruste tugi
 
    - Veebilehitsejate tugi
+
+NB! vt. tööjotuse detailid, tiimi liikmete rollid jne 
 
