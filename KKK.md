@@ -15,7 +15,7 @@
 **4. Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
    **Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?**
 
-   **Vastus:** Püüame teha ülesanded vastavalt projektiplaanilem mistõttu lõpus kulub projektile vähem aega,
+   **Vastus:** Püüame teha ülesanded vastavalt projektiplaanile mistõttu lõpus kulub projektile vähem aega,
    kui alguses. See sobib kõikidele tiimi liikmetele. Vajadusel saame kokku tulla ja koos teha, aga enamasti 
    töötame eraldi, suheldes skypes.
  
