@@ -12,22 +12,24 @@ kokku: 6p.
 
 **2. (08.03.2015)**
 
-   - Projektiplaan 1p.
+   - Projektiplaan 1p. OK
+
+   - Requirements gathering 1p.
 
    - Rakenduse ülesseadmine testkeskkonda 1p.
 
-   - Serveri osa loomine (PHP) 1p.
+   - Serveri osa loomine (PHP) 1p. OK
 
-   - Kliendi osa alustamine (home page) 1p. (HTML, CSS)
+   - Kliendi osa alustamine (home page) 1p. (HTML, CSS) OK
 
-   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p.
+   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p. OK
 
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
      esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6
 
    - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4
 
-   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 1*(1+0.2(4-4)) = 1.4
+   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 1*(1+0.2(4-2)) = 1.4
 
 kokku: 11.4p.
 
@@ -39,7 +41,9 @@ kokku: 11.4p.
 
    - Päringute arvu ja mahu piiramine  1*(1+0.2(4-3)) = 1.2
 
-kokku: 4.6
+   - artiklid.php edasiarendamine ("turn page" effekti seadistamine) 1p. 
+
+kokku: 5.6
 
 **4.  (05.04.2015)**
 
@@ -74,8 +78,9 @@ kokku: 5p.
    - Automaattestid 1p.
 
    - Jõudlustestid 1p.
-
-kokku: 4p.
+´
+   - disaini kinnitamine (lõppversioon) 1p.
+kokku: 5p.
 
 **7. (24.05.2015)**
 
@@ -87,7 +92,7 @@ kokku: 4p.
 
 kokku: 5p.
 
-KOKKU: 39.6p
+KOKKU: 41.6p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
