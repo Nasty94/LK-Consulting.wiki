@@ -1,6 +1,9 @@
-# Welcome to the Analytics-Research-firm wiki!
+# LKconsulting koodirepositooriumi wiki leheküg!
 
-Here we will write about all our homework (etc what we have done). Also there will be needed descriptions,
-explanations and instructions.
+Siin asub informatsioon meie tulemustest ja progressist veebirakenduse arendamises. Töö on jagatud etappideks. 
 
-See our first HW results here: [Homework 1](https://github.com/Nasty94/Analytics-Research-firm/wiki/Homework-1-%2815.02.2015%29)
+Kokku on 7 etappi ning iga jaoks on loodud eraldi wiki leht:
+
+Etapp 1: [Kodutöö 1](https://github.com/Nasty94/LK-consulting/wiki/Kodutöö-1-%2815.02.2015%29)
+
+Etapp 2: [Kodutöö 2](https://github.com/Nasty94/LK-consulting/wiki/Kodutöö-2-%2808.03.2015%29)
