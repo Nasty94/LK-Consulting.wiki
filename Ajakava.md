@@ -47,7 +47,11 @@ kokku: 11.4p.
 
    - Emaili püstitamine 1p.
 
-kokku: 7.6
+   - Andmebaasi edasiarendamine (st uute tabelite loomine, uute andmete lisamine andmebaasi) 1p.
+
+   - Andmete kuvamine admin lehele (+ admini lehe disaini muudatused) 1p.
+
+kokku: 9.6
 
 **4.  (05.04.2015)**
 
@@ -96,7 +100,7 @@ kokku: 5p.
 
 kokku: 5p.
 
-KOKKU: 43.6p
+KOKKU: 45.6p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
