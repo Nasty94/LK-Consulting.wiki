@@ -90,7 +90,12 @@ kokku: 5p.
    - Jõudlustestid 1p.
 ´
    - disaini kinnitamine (lõppversioon) 1p.
-kokku: 5p.
+
+   - manuaalne testimine (kliendi ja admini kasutajana) 1p.
+
+   - testimise raporti tegemine 1p.
+
+kokku: 7p.
 
 **7. (24.05.2015)**
 
@@ -102,7 +107,7 @@ kokku: 5p.
 
 kokku: 5p.
 
-KOKKU: 45.6p
+KOKKU: 47.6p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
