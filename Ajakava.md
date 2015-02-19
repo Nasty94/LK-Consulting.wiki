@@ -22,7 +22,7 @@ kokku: 6p.
 
    - Kliendi osa alustamine (home page) 1p. (HTML, CSS) OK
 
-   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p. OK
+   - Kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p. OK
 
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
      esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6
@@ -75,7 +75,7 @@ kokku: 4p.
 
    - Veebilehitseja edasi-tagasi nuppude tugi 2p.
 
-   - veebirakenduse töö optimeerimine 1p.
+   - Veebirakenduse töö optimeerimine 1p.
 
    - Disaini täiendamine 1p.
 
@@ -90,11 +90,11 @@ kokku: 5p.
 
    - Jõudlustestid 1p.
 ´
-   - disaini kinnitamine (lõppversioon) 1p.
+   - Disaini kinnitamine (lõppversioon) 1p.
 
-   - manuaalne testimine (kliendi ja admini kasutajana) 1p.
+   - Manuaalne testimine (kliendi ja admini kasutajana) 1p.
 
-   - testimise raporti tegemine 1p.
+   - Testimise raporti tegemine 1p.
 
 kokku: 7p.
 
@@ -108,7 +108,7 @@ kokku: 7p.
 
 kokku: 5p.
 
-KOKKU: 48p
+#KOKKU: 48p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
