@@ -14,7 +14,7 @@ kokku: 6p.
 
    - Projektiplaan 1p. OK
 
-   - Requirements gathering 1p.
+   - Requirements gathering 1p. OK
 
    - Rakenduse ülesseadmine testkeskkonda 1p.
 
@@ -32,6 +32,7 @@ kokku: 6p.
    - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
 
    1*(1+0.2(4-2)) = 1.4
+
 
 kokku: 11.4p.
 
