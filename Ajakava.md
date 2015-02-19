@@ -108,7 +108,7 @@ kokku: 7p.
 
 kokku: 5p.
 
-#KOKKU: 48p
+**KOKKU: 48p**
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
