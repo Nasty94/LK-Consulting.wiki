@@ -64,7 +64,7 @@ kokku: 9.6
 
    - Uudiste poraal loomine ja teavitamise seadmine 1p.
 
-   - Kasutaja kontot loomine 1p.
+   - Klient -> admin, admin -> klient ühenduse loomine
 
 kokku: 4p.
 
