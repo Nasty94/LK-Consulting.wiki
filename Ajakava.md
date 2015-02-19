@@ -1,12 +1,12 @@
 **1. (15.02.2015)**
 
-   - Meeskonna loomine ja projekti valimine 1p.
+   - Meeskonna loomine ja projekti valimine 1p. OK
 
-   - Rakenduse koodirepositooriumi üles seadmine 1p.
+   - Rakenduse koodirepositooriumi üles seadmine 1p. OK
 
-   - Prototüüp 1p.
+   - Prototüüp 1p. OK
 
-   - Projekti kirjeldus 1p.
+   - Projekti kirjeldus 1p. OK
 
 kokku: 6p. 
 
