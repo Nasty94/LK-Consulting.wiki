@@ -43,7 +43,11 @@ kokku: 11.4p.
 
    - artiklid.php edasiarendamine ("turn page" effekti seadistamine) 1p. 
 
-kokku: 5.6
+   - PHPMailer() seadistamine 1p.
+
+   - Emaili püstitamine 1p.
+
+kokku: 7.6
 
 **4.  (05.04.2015)**
 
@@ -92,7 +96,7 @@ kokku: 5p.
 
 kokku: 5p.
 
-KOKKU: 41.6p
+KOKKU: 43.6p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
