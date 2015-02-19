@@ -1,11 +1,11 @@
-**For this homework we have:**
+**Mida me tegime**
 
-- got you team for project, which members are Annett Saarik, Markus Lipus and Anastassia Ivanova
+- moodustasime meeskonna. Liikmed on Anastassia Ivanova, Annett Saarik, Markus Lippus
 
-- got git system working
+- koodirepositooriumi seadistamine (Github)
 
-- written project description
+- kirjutasime projekti kirjeldust (vt../project description/ConsultingLK.docx)
 
-- made the prototype of web application
+- tegime prototüüpi (vt../project description/Analyticsfirm-specification.pdf)
 
-- added project logo
+- valime logo
