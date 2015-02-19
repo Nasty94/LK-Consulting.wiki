@@ -8,9 +8,9 @@
 
    - Projekti kirjeldus 1p.
 
-kokku: 4p.
+kokku: 6p. 
 
-**2. (02.03.2015)**
+**2. (08.03.2015)**
 
    - Projektiplaan 1p.
 
@@ -20,16 +20,18 @@ kokku: 4p.
 
    - Kliendi osa alustamine (home page) 1p. (HTML, CSS)
 
+   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p.
+
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
      esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6
 
    - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4
 
-kokku: 10p.
+   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 1*(1+0.2(4-4)) = 1.4
+
+kokku: 11.4p.
+
 **3.  (15.03.2015)**
-
-
-   - kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p.
 
    - AJAX kasutamine 1*(1+0.2(4-3)) = 1.2
 
@@ -46,13 +48,11 @@ kokku: 4.6
    - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
      1*(1+0.2(4-4)) = 1p.
 
-   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 1*(1+0.2(4-4)) = 1.0
-
    - Uudiste poraal loomine ja teavitamise seadmine 1p.
 
    - Kasutaja kontot loomine 1p.
 
-kokku: 5p.
+kokku: 4p.
 
 **5.  (26.04.2015)**
 
@@ -87,7 +87,7 @@ kokku: 4p.
 
 kokku: 5p.
 
-KOKKU: 37.6p
+KOKKU: 39.6p
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
