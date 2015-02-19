@@ -29,7 +29,9 @@ kokku: 6p.
 
    - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4
 
-   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 1*(1+0.2(4-2)) = 1.4
+   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
+
+   1*(1+0.2(4-2)) = 1.4
 
 kokku: 11.4p.
 
