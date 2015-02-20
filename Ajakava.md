@@ -50,11 +50,13 @@ kokku: 11.4p.
 
    - Emaili püstitamine 1p.
 
+   - JavaScripti kasutamine 1p.
+
    - Andmebaasi edasiarendamine (st uute tabelite loomine, uute andmete lisamine andmebaasi) 1p.
 
    - Andmete kuvamine admin lehele (+ admini lehe disaini muudatused) 1p.
 
-kokku: 9.6
+kokku: 10.6
 
 **4.  (05.04.2015)**
 
@@ -66,8 +68,10 @@ kokku: 9.6
    - Uudiste poraal loomine ja teavitamise seadmine 1p.
 
    - Klient -> admin, admin -> klient ühenduse loomine
+   
+   - Klientide andmed kuvamine adminile. 1p.
 
-kokku: 4p.
+kokku: 5p.
 
 **5.  (26.04.2015)**
 
@@ -108,7 +112,7 @@ kokku: 7p.
 
 kokku: 5p.
 
-**KOKKU: 48p**
+**KOKKU: 50p**
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
 
