@@ -22,7 +22,11 @@
 **5. Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB!**
    **Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.**
 
-   **Vastus:** 
+   **Vastus:** Anastassia - töö planeerimine, nõuete kogumine, disaini loomine, MYSQLga ühendumine, serveri loomine ja arendamine, andmebaasi andmete kasutamine (salevstamine, kuvamine).
+
+              Annett - kasutajate konto edasi arendamine, toetades loodud disainile.
+
+              Markus - andmebaasi haldamine, disaini edasi arendamine, rakenduse kaunistamine.
    
 
 **6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.**
