@@ -71,6 +71,14 @@ kokku: 10.6
    
    - Klientide andmed kuvamine adminile. 1p.
 
+   - real time comments system 
+
+   - blogi loomine (arhiveerimine, teksti lisamine)
+
+   - facebook lingi lisamine
+
+   - sõnumite arhiveerimine admini kontolt
+
 kokku: 5p.
 
 **5.  (26.04.2015)**
