@@ -19,10 +19,10 @@
    kui alguses. See sobib kõikidele tiimi liikmetele. Vajadusel saame kokku tulla ja koos teha, aga enamasti 
    töötame eraldi, suheldes skypes.
  
-**5. Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB! **
+**5. Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB!**
    **Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.**
 
-   **Vastus:**
+   **Vastus:** 
    
 
 **6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.**
