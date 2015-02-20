@@ -26,12 +26,11 @@
                 loomine ja arendamine, andmebaasi andmete kasutamine (salevstamine, kuvamine),
                 veebirakendsue töö optimeerimine, kliendi osa edasiarendamine.
 
+Annett - kasutajate konto edasi arendamine, toetades loodud disainile,
+automaattestid, jõudlustestid, manual testid, aknasuuruste tugi, veebilehitsejate tugi. 
 
-                Annett - kasutajate konto edasi arendamine, toetades loodud disainile,
-                automaattestid, jõudlustestid, manual testid, aknasuuruste tugi, veebilehitsejate tugi. 
-
-                Markus - andmebaasi haldamine, disaini edasi arendamine, rakenduse kaunistamine, 
-                AJAX kasutamine, andmebaasi päringute optimeerimine.
+Markus - andmebaasi haldamine, disaini edasi arendamine, rakenduse kaunistamine, 
+AJAX kasutamine, andmebaasi päringute optimeerimine.
    
 
 **6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.**
