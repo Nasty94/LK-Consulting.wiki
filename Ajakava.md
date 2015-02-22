@@ -16,7 +16,7 @@ kokku: 6p.
 
    - Requirements gathering 1p. OK
 
-   - Rakenduse ülesseadmine testkeskkonda 1p.
+   - Rakenduse ülesseadmine testkeskkonda 1p. OK
 
    - Serveri osa loomine (PHP) 1p. OK
 
