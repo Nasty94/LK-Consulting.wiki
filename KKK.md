@@ -30,7 +30,7 @@ Annett - kasutajate konto edasi arendamine, toetades loodud disainile,
 automaattestid, jõudlustestid, manual testid, aknasuuruste tugi, veebilehitsejate tugi. 
 
 Markus - andmebaasi haldamine, disaini edasi arendamine, rakenduse kaunistamine, 
-AJAX kasutamine, andmebaasi päringute optimeerimine.
+AJAX kasutamine, andmebaasi päringute optimeerimine, testkeskkonda seadistamine.
    
 
 **6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.**
