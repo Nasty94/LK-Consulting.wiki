@@ -1,28 +1,28 @@
 # Funktsionaalsed nõuded.
 
-1. Andmebaasis peab olema informatsioon klientide, tellimuste kohta. Ning eraldi tabel, kus on näha, millal veebilehel toimusid uuendused.
+1. Andmebaasis peab olema informatsioon klientide ja tellimuste kohta. Ning eraldi tabel, kus on andmed selle kohta, millal veebilehel toimusid uuendused.
 
 2. Veebilehe oma  meiliaadress.
 
-3. Registreerimise ja sisselogimise süsteem.
+3. Registreerumise ja sisselogimise süsteem.
 
-4. Piirangud mitte reistreerunutele kasutajale (nt, ei saa tellimusi teha).
+4. Piirangud mitteregistreerunud kasutajale (ei saa tellimusi teha, vms).
 
-5. Admin saab lisada artikleid veebilehele.
+5. Administraator saab lisada artikleid veebilehele.
 
 6. Võimalus muuta parooli.
 
-7. Registreerimisel saadetakse emailile kinnituskirja.
+7. Registreerumisel saadetakse emailile kinnituskiri(koos kinnituskoodiga).
 
 # Disaini nõuded.
 
 1. Drop down menu.
 
-2. Kasutajate kontos on ka vertikaalne menu, kus nad saavad muuta oma andmed, vaadata tellimusi, saata sõnumeid.
+2. Kasutajate kontos on ka vertikaalne menüü, kus nad saavad muuta oma andmed, vaadata tellimusi ja saata sõnumeid.
 
 3. Hele background (helesinine, heleroheline).
 
-4. Lisada pildi headerisse.
+4. Lisada pilt header'sse.
 
 # Mittefunktsionaalsed nõuded.
 
