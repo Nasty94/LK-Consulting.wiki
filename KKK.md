@@ -6,7 +6,7 @@
 **2. Meeskonna ja rolli kirjeldus: Kuidas te näete et teie meeskonnas rollid jagunevad?**
      **Kes tegeleb millega   meeskonnas?**
 
-   **Vastus:** Iga etappi alguses jaotame ülesanded võrdselt (iga tiimi liikme järdi soovidel).
+   **Vastus:** Iga etappi alguses jaotame ülesanded võrdselt (iga tiimiliikme enda soovide järgi, kui see on võimalik).
 
 **3. Kes on projekti juht?**
 
@@ -15,21 +15,18 @@
 **4. Palju aega keegi saab panustada projekti? Kas kellegil on alguse poole rohkem aega ja lõpu poole vähem?**
    **Kas tulete kokku laupäeviti, et arendada või teeb igaüks oma kodus?**
 
-   **Vastus:** Püüame teha ülesanded vastavalt projektiplaanile mistõttu lõpus kulub projektile vähem aega,
-   kui alguses. See sobib kõikidele tiimi liikmetele. Vajadusel saame kokku tulla ja koos teha, aga enamasti 
-   töötame eraldi, suheldes skypes.
+   **Vastus:** Püüame teha ülesanded vastavalt projektiplaanile ja loodame, et sellise lähenemisega kulub projektile vähem aega. See sobib kõikidele tiimi liikmetele. Vajadusel saame kokku tulla ja koos teha, aga enamasti töötame eraldi ja suhtleme Skype's.
  
 **5. Esitada esialgne tööülesannete jaotus kasutades Github tööülesannete halduslahenduse võimalusi. NB!**
    **Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.**
 
-   **Vastus:**  Anastassia - töö planeerimine, nõuete kogumine, disaini loomine, MYSQLga ühendumine, serveri 
-                loomine ja arendamine, andmebaasi andmete kasutamine (salevstamine, kuvamine),
-                veebirakendsue töö optimeerimine, kliendi osa edasiarendamine.
+   **Vastus:**  Anastassia - töö planeerimine, nõuete kogumine, disaini loomine, MYSQL'ga ühendamine, serveri 
+                loomine ja arendamine, andmebaasi andmete kasutamine (salvestamine, kuvamine),                veebirakenduse töö optimeerimine, kliendi osa edasiarendamine.
 
-Annett - kasutajate konto edasi arendamine, toetades loodud disainile,
-automaattestid, jõudlustestid, manual testid, aknasuuruste tugi, veebilehitsejate tugi. 
+Annett - kasutajakonto edasiarendamine, toetades loodud disainile,
+automaattestid, jõudlustestid, manuaaltestid, aknasuuruste tugi, veebilehitsejate tugi. 
 
-Markus - andmebaasi haldamine, disaini edasi arendamine, rakenduse kaunistamine, 
+Markus - andmebaasi haldamine, disaini edasiarendamine, rakenduse kaunistamine, 
 AJAX kasutamine, andmebaasi päringute optimeerimine, testkeskkonda seadistamine.
    
 
