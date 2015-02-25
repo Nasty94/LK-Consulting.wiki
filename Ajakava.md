@@ -33,9 +33,9 @@ kokku: SAIME: 6p.
 
    1*(1+0.2(4-2)) = 1.4
 
-   - real time commen system
+   - real time comment system
  
-   - tellimuste vormistamine ja arhiveerimine
+   - tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
 
 
 kokku: 11.4p.
