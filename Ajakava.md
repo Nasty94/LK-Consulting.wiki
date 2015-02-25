@@ -33,9 +33,9 @@ kokku: SAIME: 6p.
 
    1*(1+0.2(4-2)) = 1.4
 
-   - real time comment system
+   - real time comment system OK
 
-   - facebook lingi lisamine
+   - facebook lingi lisamine OK
  
    - tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
 
