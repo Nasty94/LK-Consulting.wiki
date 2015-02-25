@@ -21,13 +21,13 @@
    **Veenduge, et teie plaanitud ajakavasse jääks piisavalt varuaega ootamatustega tegelemiseks.**
 
    **Vastus:**  Anastassia - töö planeerimine, nõuete kogumine, disaini loomine, MYSQL'ga ühendamine, serveri 
-                loomine ja arendamine, andmebaasi andmete kasutamine (salvestamine, kuvamine),                veebirakenduse töö optimeerimine, kliendi osa edasiarendamine.
+                loomine ja arendamine, andmebaasi andmete kasutamine (salvestamine, kuvamine),                veebirakenduse töö optimeerimine, kliendi osa edasiarendamine, real time comment system, admin konto loomine
 
-Annett - kasutajakonto edasiarendamine, toetades loodud disainile,
+Annett - kasutajakonto edasiarendamine, toetades loodud disainile, tellimuste vormistamine ja andmebaasi salvetamine,
 automaattestid, jõudlustestid, manuaaltestid, aknasuuruste tugi, veebilehitsejate tugi. 
 
 Markus - andmebaasi haldamine, disaini edasiarendamine, rakenduse kaunistamine, 
-AJAX kasutamine, andmebaasi päringute optimeerimine, testkeskkonda seadistamine.
+AJAX kasutamine, andmebaasi päringute optimeerimine, testkeskkonda seadistamine, PHPMailer seadistamine.
    
 
 **6. Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.**
