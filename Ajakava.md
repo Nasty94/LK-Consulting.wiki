@@ -33,6 +33,10 @@ kokku: SAIME: 6p.
 
    1*(1+0.2(4-2)) = 1.4
 
+   - real time commen system
+ 
+   - tellimuste vormistamine ja arhiveerimine
+
 
 kokku: 11.4p.
 
@@ -90,6 +94,8 @@ kokku: 5p.
    - Veebirakenduse töö optimeerimine 1p.
 
    - Disaini täiendamine 1p.
+
+   - "koristamine" -> disaini kontroll, failide pakkimine
 
 kokku: 5p.
 
