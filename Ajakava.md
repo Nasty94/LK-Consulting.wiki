@@ -8,7 +8,7 @@
 
    - Projekti kirjeldus 1p. OK
 
-kokku: 6p. 
+kokku: SAIME: 6p. 
 
 **2. (08.03.2015)**
 
