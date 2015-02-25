@@ -34,6 +34,8 @@ kokku: SAIME: 6p.
    1*(1+0.2(4-2)) = 1.4
 
    - real time comment system
+
+   - facebook lingi lisamine
  
    - tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
 
@@ -52,7 +54,7 @@ kokku: 11.4p.
 
    - PHPMailer() seadistamine 1p.
 
-   - Emaili püstitamine 1p.
+   - Emaili püstitamine 1p. ?????
 
    - JavaScripti kasutamine 1p.
 
@@ -78,8 +80,6 @@ kokku: 10.6
    - real time comments system 
 
    - blogi loomine (arhiveerimine, teksti lisamine)
-
-   - facebook lingi lisamine
 
    - sõnumite arhiveerimine admini kontolt
 
