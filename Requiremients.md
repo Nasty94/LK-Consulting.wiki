@@ -2,7 +2,7 @@
 
 1. Andmebaasis peab olema informatsioon klientide ja tellimuste kohta. Ning eraldi tabel, kus on andmed selle kohta, millal veebilehel toimusid uuendused.
 
-2. Veebilehe oma  meiliaadress.
+2. Veebilehe oma  meiliaadress. ???? ei ole täpsustatud
 
 3. Registreerumise ja sisselogimise süsteem.
 
@@ -14,6 +14,10 @@
 
 7. Registreerumisel saadetakse emailile kinnituskiri(koos kinnituskoodiga).
 
+8. Adminil on võimalus arhiveerida tellimused admini kontol.
+
+9. Adminil on õigus eemaldada kasutajat andmebaasist.
+
 # Disaini nõuded.
 
 1. Drop down menu.
@@ -24,6 +28,10 @@
 
 4. Lisada pilt header'sse.
 
+5. Link facebookile.
+
 # Mittefunktsionaalsed nõuded.
 
 1. Eestikeelne veebilehekülg.
+
+2. Mõned lehed peavad olema tõlgitud inglise keelde.
