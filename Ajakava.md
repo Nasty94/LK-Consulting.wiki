@@ -27,7 +27,7 @@ kokku: SAIME: 6p.
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
      esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6
 
-   - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4
+   - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4 OK 
 
    - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
 
@@ -39,8 +39,12 @@ kokku: SAIME: 6p.
  
    - tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
 
+   - kontakt firma esindajaga 1p. OK
 
-kokku: 11.4p.
+   - - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel)
+
+
+kokku: 13.4p.
 
 **3.  (15.03.2015)**
 
@@ -76,8 +80,6 @@ kokku: 10.6
    - Klient -> admin, admin -> klient ühenduse loomine
    
    - Klientide andmed kuvamine adminile. 1p.
-
-   - real time comments system 
 
    - blogi loomine (arhiveerimine, teksti lisamine)
 
