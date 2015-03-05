@@ -29,7 +29,7 @@ kokku: SAIME: 6p.
 
    - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4 OK 
 
-   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) 
+   - Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)  OK
 
    1*(1+0.2(4-2)) = 1.4
 
