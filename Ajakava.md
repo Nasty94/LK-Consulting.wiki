@@ -54,9 +54,9 @@ kokku: 13.4p.
 
    - Päringute arvu ja mahu piiramine  1*(1+0.2(4-3)) = 1.2
 
-   - artiklid.php edasiarendamine ("turn page" effekti seadistamine) 1p. 
+   - artiklid.php edasiarendamine  1p. 
 
-   - PHPMailer() seadistamine 1p.
+   - Google tracking 1p.
 
    - Emaili püstitamine 1p. ?????
 
