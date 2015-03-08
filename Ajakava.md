@@ -25,7 +25,7 @@ kokku: SAIME: 6p.
    - Kliendi osa arendamine (kasutaja kontot loomine, ettevõte ja esinadaja kirjeldus lehe loomine) 1p. OK
 
    - Andmete salvestamine andmebaasi, Andmebaasi andmete esitamine (sh. JOIN lause) , Agregeeritud andmete   
-     esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6
+     esitamine, Andmete surumine 4*(1+0.2*(4-2)) = 4*(1.4) = 5.6 OK
 
    - Autentimine (Google Account) 1*(1+0.2(4-2)) = 1.4 OK 
 
@@ -37,11 +37,11 @@ kokku: SAIME: 6p.
 
    - facebook lingi lisamine OK
  
-   - tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
+   - tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p. OK
 
    - kontakt firma esindajaga 1p. OK
 
-   - - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel)
+   - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel)
 
 
 kokku: 13.4p.
