@@ -41,10 +41,15 @@ kokku: SAIME: 6p.
 
    - kontakt firma esindajaga 1p. OK
 
-   - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel)
+   - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel; data PUSH)
+    
+   - Andmete kuvamine admin lehele (+ admini lehe disaini muudatused) 1p. OK
 
+   - Klientide andmed kuvamine adminile. 1p. OK
 
-kokku: 13.4p.
+   - Veebilehitseja edasi-tagasi nuppude tugi 2p. OK
+
+kokku: 17.4p.
 
 **3.  (15.03.2015)**
 
@@ -58,15 +63,16 @@ kokku: 13.4p.
 
    - Google tracking 1p.
 
-   - Emaili püstitamine 1p. ?????
-
    - JavaScripti kasutamine 1p.
 
    - Andmebaasi edasiarendamine (st uute tabelite loomine, uute andmete lisamine andmebaasi) 1p.
 
-   - Andmete kuvamine admin lehele (+ admini lehe disaini muudatused) 1p.
+   - sõnumite arhiveerimine admini kontolt (contact.php)
 
-kokku: 10.6
+   - Aknasuuruste tugi 2p.
+
+
+kokku: 11.6
 
 **4.  (05.04.2015)**
 
@@ -79,19 +85,15 @@ kokku: 10.6
 
    - Klient -> admin, admin -> klient ühenduse loomine
    
-   - Klientide andmed kuvamine adminile. 1p.
-
    - blogi loomine (arhiveerimine, teksti lisamine)
 
-   - sõnumite arhiveerimine admini kontolt
 
-kokku: 5p.
+
+kokku: 4p.
 
 **5.  (26.04.2015)**
 
    - POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
-
-   - Veebilehitseja edasi-tagasi nuppude tugi 2p.
 
    - Veebirakenduse töö optimeerimine 1p.
 
@@ -99,7 +101,7 @@ kokku: 5p.
 
    - "koristamine" -> disaini kontroll, failide pakkimine
 
-kokku: 5p.
+kokku: 3p.
 
 **6.  (10.05.2015)**
    - Põhifunktsionalsus 1p.
@@ -122,11 +124,10 @@ kokku: 7p.
 
    - Verifitseerimine 1p.
  
-   - Aknasuuruste tugi 2p.
 
    - Veebilehitsejate tugi 2p.
 
-kokku: 5p.
+kokku: 3p.
 
 **KOKKU: 50p**
 
