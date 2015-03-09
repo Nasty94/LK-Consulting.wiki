@@ -63,11 +63,11 @@ kokku: 17.4p.
 
    - Google tracking 1p.
 
-   - JavaScripti kasutamine 1p.
+   - JavaScripti kasutamine 1p. OK
 
-   - Andmebaasi edasiarendamine (st uute tabelite loomine, uute andmete lisamine andmebaasi) 1p.
+   - Andmebaasi edasiarendamine (st uute tabelite loomine, uute andmete lisamine andmebaasi) 1p. OK
 
-   - sõnumite arhiveerimine admini kontolt (contact.php)
+   - sõnumite arhiveerimine admini kontolt (contact.php) OK
 
    - Aknasuuruste tugi 2p.
 
@@ -81,19 +81,17 @@ kokku: 11.6
    - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
      1*(1+0.2(4-4)) = 1p.
 
-   - Uudiste poraal loomine ja teavitamise seadmine 1p.
+   - Uudiste poraal loomine ja teavitamise seadmine 1p. OK
 
-   - Klient -> admin, admin -> klient ühenduse loomine
+   - Klient -> admin, admin -> klient ühenduse loomine 
    
-   - blogi loomine (arhiveerimine, teksti lisamine)
+   - blogi loomine (arhiveerimine, teksti lisamine) OK
 
 
 
 kokku: 4p.
 
 **5.  (26.04.2015)**
-
-   - POST, GET, PUT, HEAD jt. käskude korrektne kasutamine 1p.
 
    - Veebirakenduse töö optimeerimine 1p.
 
