@@ -7,3 +7,5 @@ Kokku on 7 etappi ning iga jaoks on loodud eraldi wiki leht:
 Etapp 1: [Kodutöö 1](https://github.com/Nasty94/LK-consulting/wiki/Kodutöö-1-%2815.02.2015%29)
 
 Etapp 2: [Kodutöö 2](https://github.com/Nasty94/LK-consulting/wiki/Kodutöö-2-%2808.03.2015%29)
+
+Etapp 3: [Kodutöö 3](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-3-(23.03.2015))
