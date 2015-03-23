@@ -28,4 +28,6 @@ Kodutöö 3 (23.03.2015)
 
 13. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) OK 
 
+14. AJAX viited (bookmarks) (Meil on iga lehe jaoks eraldi html ja seega ei ole bookmarkidega probleeme)
+
 NB! Admini konto sisselogimine - Kirjutada Annett.Saarik@gmail.com koodi saamiseks 
