@@ -22,10 +22,10 @@ Kodutöö 3 (23.03.2015)
 
 10. Andmete kuvamine admin lehele (+ admin lehe disaini muudatused) OK 
 
-NB! Admini konto sisselogimine - Kirjutada Annett.Saarik@gmail.com koodi saamiseks 
-
 11. Kliendi andmete kuvamine adminile OK
 
 12. Veebilehitseja edasi-tagasi nuppude tugi OK
 
 13. Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) OK 
+
+NB! Admini konto sisselogimine - Kirjutada Annett.Saarik@gmail.com koodi saamiseks 
