@@ -20,7 +20,9 @@ Kodutöö 3 (23.03.2015)
 
 9. JavaScripti kasutamine (Loe rohkem link esilehel; data PUSH) OK
 
-10. Andmete kuvamine admin lehele (+ admin lehe disaini muudatused) OK
+10. Andmete kuvamine admin lehele (+ admin lehe disaini muudatused) OK 
+
+NB! Admini konto sisselogimine - Kirjutada Annett.Saarik@gmail.com koodi saamiseks 
 
 11. Kliendi andmete kuvamine adminile OK
 
