@@ -72,7 +72,7 @@ kokku: 17.4p. SAIME:7.5p.
    - Aknasuuruste tugi 2p.
 
 
-kokku: 11.6
+kokku: 11.6 SAIME: 25.2
 
 **4.  (05.04.2015)**
 
