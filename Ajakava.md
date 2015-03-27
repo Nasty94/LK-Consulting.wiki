@@ -49,7 +49,7 @@ kokku: SAIME: 6p.
 
    - Veebilehitseja edasi-tagasi nuppude tugi 2p. OK
 
-kokku: 17.4p. SAIME:7.5p.
+kokku: 17.4p. SAIME:7.5p + 1p. boonus 
 
 **3.  (15.03.2015)**
 
