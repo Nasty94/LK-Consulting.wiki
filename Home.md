@@ -8,6 +8,6 @@ Etapp 1: [Kodutöö 1](https://github.com/Nasty94/LK-consulting/wiki/Kodutöö-1
 
 Etapp 2: [Kodutöö 2](https://github.com/Nasty94/LK-consulting/wiki/Kodutöö-2-%2808.03.2015%29)
 
-Etapp 3: [Kodutöö 3](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-3-(23.03.2015))
+Etapp 3: [Kodutöö 3](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-3-(23.03.2015)
 
-Etapp 4: [Kodutöö 4](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-4)
+Etapp 4: [Kodutöö 4](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-4-(06.04.15)
