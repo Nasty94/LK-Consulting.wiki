@@ -76,8 +76,6 @@ kokku: 11.6 SAIME: 25.2
 
 **4.  (05.04.2015)**
 
-   - AJAX viited (bookmarks) 1*(1+0.2(4-4)) = 1p.
-
    - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
      1*(1+0.2(4-4)) = 1p.
 
@@ -87,11 +85,14 @@ kokku: 11.6 SAIME: 25.2
    
    - blogi loomine (arhiveerimine, teksti lisamine) OK
 
+   - Veebilehitsejate tugi 2p.
 
 
 kokku: 4p.
 
 **5.  (26.04.2015)**
+
+   - AJAX viited (bookmarks) 1*(1+0.2(4-4)) = 1p.
 
    - Veebirakenduse töö optimeerimine 1p.
 
@@ -121,13 +122,9 @@ kokku: 7p.
 **7. (24.05.2015)**
 
    - Verifitseerimine 1p.
- 
-
-   - Veebilehitsejate tugi 2p.
 
 kokku: 3p.
 
 **KOKKU: 50p**
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
-
