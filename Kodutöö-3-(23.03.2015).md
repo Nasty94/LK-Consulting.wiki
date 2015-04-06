@@ -18,7 +18,7 @@ Kodutöö 3 (23.03.2015)
 
 8. Tellimuste vormistamine ja arhiveerimine -> POST, GET, PUT, HEAD jt. käskude korrektne kasutamine OK
 
-9. JavaScripti kasutamine (Loe rohkem link esilehel; data PUSH) OK
+9. JavaScripti kasutamine (Loe rohkem link esilehel; data PUSH on realiseeritud administraatori vaates, lehel "Kõik kliendid") OK
 
 10. Andmete kuvamine admin lehele (+ admin lehe disaini muudatused) OK 
 
