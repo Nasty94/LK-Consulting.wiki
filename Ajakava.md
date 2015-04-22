@@ -88,7 +88,7 @@ kokku: 11.6 SAIME: 25.2
    - Veebilehitsejate tugi 2p.
 
 
-kokku: 4p.
+kokku: 4p. SAIME: 3p.
 
 **5.  (26.04.2015)**
 
