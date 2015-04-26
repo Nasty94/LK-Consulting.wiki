@@ -87,6 +87,8 @@ kokku: 11.6 SAIME: 25.2
 
    - Veebilehitsejate tugi 2p.
 
+   - URI-de korrektne kasutamine 1p.
+
 
 kokku: 4p. SAIME: 3p.
 
@@ -105,19 +107,15 @@ kokku: 3p.
 **6.  (10.05.2015)**
    - Põhifunktsionalsus 1p.
 
-   - URI-de korrektne kasutamine 1p.
-
    - Automaattestid 1p.
 
    - Jõudlustestid 1p.
-´
-   - Disaini kinnitamine (lõppversioon) 1p.
 
    - Manuaalne testimine (kliendi ja admini kasutajana) 1p.
 
    - Testimise raporti tegemine 1p.
 
-kokku: 7p.
+kokku: 5p.
 
 **7. (24.05.2015)**
 
