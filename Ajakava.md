@@ -85,12 +85,10 @@ kokku: 11.6 SAIME: 25.2
    
    - blogi loomine (arhiveerimine, teksti lisamine) OK
 
-   - Veebilehitsejate tugi 2p.
-
    - URI-de korrektne kasutamine 1p.
 
 
-kokku: 4p. SAIME: 3p.
+kokku: 3p. SAIME: 3p.
 
 **5.  (26.04.2015)**
 
@@ -118,6 +116,8 @@ kokku: 3p.
 kokku: 5p.
 
 **7. (24.05.2015)**
+
+  - Veebilehitsejate tugi 2p.
 
    - Verifitseerimine 1p.
 
