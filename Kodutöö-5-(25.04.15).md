@@ -1,13 +1,14 @@
 Selleks etapiks on tehtud:
 
-AJAX implementeerimine
+AJAX implementeerimine (2.2) - 1p
 
-Võrguühenduseta kasutatava funktsionaalsuse realiseereimine
+Võrguühenduseta kasutatava funktsionaalsuse realiseereimine (2.3) - 1p
 
-Admini lehete lisamine
+Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) - 1p
 
-JavaScripti eemaldamine HTML-st
+HTML kehtivus - 1p
 
-HTML ja CSS veode parandamine
+CSS kehtivus - 1p
 
-Koodi koristamine ja debuggimine
+
+
