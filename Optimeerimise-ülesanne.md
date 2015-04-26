@@ -1,4 +1,4 @@
-NB! Kasutasime https://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Flk-consulting.azurewebsites.net%2Fsource%2F&tab=desktop
+NB! Kasutasime https://developers.google.com/speed/pagespeed/insights/?url=http%3A%2F%2Flk-consulting.azurewebsites.net%2Fsource%2F
 
 vt web.config
 
