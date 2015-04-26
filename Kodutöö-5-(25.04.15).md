@@ -10,6 +10,4 @@ JavaScripti eemaldamine HTML-st
 
 HTML ja CSS veode parandamine
 
-Veebirakenduse töö optimeerimine
-
 Koodi koristamine ja debuggimine
