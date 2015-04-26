@@ -10,5 +10,6 @@ HTML kehtivus - 1p
 
 CSS kehtivus - 1p
 
+Veebirakendsute optimeerimine (vt "optimeerimise ülesanne" lehe) 1p
 
 
