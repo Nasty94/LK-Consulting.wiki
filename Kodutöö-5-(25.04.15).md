@@ -1,6 +1,6 @@
 Selleks etapiks on tehtud:
 
-AJAX implementeerimine (2.2) - 1p
+AJAX implementeerimine (2.2) - 1p (implementeeritud contact.php lehel. Suunab POSTis olevad andmed SendContactEmail funktsioonile fg_membersite'is.)
 
 Võrguühenduseta kasutatava funktsionaalsuse realiseereimine (2.3) - 1p
 
