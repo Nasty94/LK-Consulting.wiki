@@ -13,3 +13,5 @@ Etapp 3: [Kodutöö 3](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6
 Etapp 4: [Kodutöö 4](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-4-(06.04.15))
 
 Etapp 5: [Kodutöö 5](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-5-(25.04.15))
+
+Etapp 6: [Kodutöö 6](https://github.com/Nasty94/LK-Consulting/wiki/Kodut%C3%B6%C3%B6-6)
