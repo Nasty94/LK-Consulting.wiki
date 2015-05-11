@@ -5,6 +5,12 @@ https://github.com/Nasty94/LK-Consulting/tree/master/project%20description/Load%
 
 5.2. Automaattestid:
 
+Testide skript asub:
+https://github.com/Nasty94/LK-Consulting/blob/master/Automaattestid_selenium.py
+
+Skript on kirjutatud Pythonis ja käivitub kui arvutis jookseb selenium server.
+Antud hetkel genereerib skript HTML raporti ja vajab selleks HTMLTestrunnerit.
+
 1) Commentsüsteemi test - OK
 
 2) Registreerimistest - OK
