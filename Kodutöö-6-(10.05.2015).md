@@ -12,3 +12,5 @@ https://github.com/Nasty94/LK-Consulting/tree/master/project%20description/Load%
 3) Login test - Test ei tee google sign-ini, sest ei tahtnud oma google'i parooli netti jagada
 
 4) Tellimuse tegemise test - OK
+
+Kõik toimingud tekitavad lehel mingisuguse muutuse või laevad lehele uut teksti. Testid kontrollivad soovitud tulemuse saamist kontrollides, kas lehel on vastav tekst.
