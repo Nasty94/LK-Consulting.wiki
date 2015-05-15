@@ -72,7 +72,7 @@ kokku: 17.4p. SAIME:7.5p + 1p. boonus
    - Aknasuuruste tugi 2p.
 
 
-kokku: 11.6 SAIME: 25.2
+kokku: 11.6 SAIME: 28.8
 
 **4.  (05.04.2015)**
 
@@ -88,7 +88,7 @@ kokku: 11.6 SAIME: 25.2
    - URI-de korrektne kasutamine 1p.
 
 
-kokku: 3p. SAIME: 3p.
+kokku: 3p. SAIME: 3 + 1.p boonus
 
 **5.  (26.04.2015)**
 
@@ -100,7 +100,7 @@ kokku: 3p. SAIME: 3p.
 
    - "koristamine" -> disaini kontroll, failide pakkimine
 
-kokku: 3p.
+kokku: 3p. SAIME:10.8
 
 **6.  (10.05.2015)**
    - Põhifunktsionalsus 1p.
@@ -113,7 +113,7 @@ kokku: 3p.
 
    - Testimise raporti tegemine 1p.
 
-kokku: 5p.
+kokku: 5p. SAIME:  1.p boonus
 
 **7. (24.05.2015)**
 
@@ -123,6 +123,6 @@ kokku: 5p.
 
 kokku: 3p.
 
-**KOKKU: 50p**
+**KOKKU: 50p** KOKKU: 58.6
 
 NB! vt. tööjaotuse detailid, tiimi liikmete rollid jne [siit](https://github.com/Nasty94/Analytics-Research-firm/wiki/KKK)
