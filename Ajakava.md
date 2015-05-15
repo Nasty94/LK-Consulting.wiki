@@ -41,7 +41,7 @@ kokku: SAIME: 6p.
 
    - kontakt firma esindajaga 1p. OK
 
-   - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel; data PUSH)
+   - JavaScripti kasutamine 1p. OK (Loe rohkem link esilehel; data PUSH) OK
     
    - Andmete kuvamine admin lehele (+ admini lehe disaini muudatused) 1p. OK
 
@@ -53,11 +53,11 @@ kokku: 17.4p. SAIME:7.5p + 1p. boonus
 
 **3.  (15.03.2015)**
 
-   - AJAX kasutamine 1*(1+0.2(4-3)) = 1.2
+   - AJAX kasutamine 1*(1+0.2(4-3)) = 1.2 OK
 
-   - Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  1*(1+0.2(4-3)) = 1.2
+   - Võrguühenduseta kasutatav vähemalt osa funktsionaalsust  1*(1+0.2(4-3)) = 1.2 OK
 
-   - Päringute arvu ja mahu piiramine  1*(1+0.2(4-3)) = 1.2
+   - Päringute arvu ja mahu piiramine  1*(1+0.2(4-3)) = 1.2 OK
 
    - artiklid.php edasiarendamine  1p. 
 
@@ -69,7 +69,7 @@ kokku: 17.4p. SAIME:7.5p + 1p. boonus
 
    - sõnumite arhiveerimine admini kontolt (contact.php) OK
 
-   - Aknasuuruste tugi 2p.
+   - Aknasuuruste tugi 2p. OK
 
 
 kokku: 11.6 SAIME: 28.8
@@ -77,7 +77,7 @@ kokku: 11.6 SAIME: 28.8
 **4.  (05.04.2015)**
 
    - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
-     1*(1+0.2(4-4)) = 1p.
+     1*(1+0.2(4-4)) = 1p. 
 
    - Uudiste poraal loomine ja teavitamise seadmine 1p. OK
 
@@ -85,41 +85,50 @@ kokku: 11.6 SAIME: 28.8
    
    - blogi loomine (arhiveerimine, teksti lisamine) OK
 
-   - URI-de korrektne kasutamine 1p.
+   - URI-de korrektne kasutamine 1p. OK
 
 
 kokku: 3p. SAIME: 3 + 1.p boonus
 
 **5.  (26.04.2015)**
 
-   - AJAX viited (bookmarks) 1*(1+0.2(4-4)) = 1p.
+   - AJAX viited (bookmarks) 1*(1+0.2(4-4)) = 1p.OK
 
-   - Veebirakenduse töö optimeerimine 1p.
+   - Veebirakenduse töö optimeerimine 1p. OK
 
-   - Disaini täiendamine 1p.
+   - Disaini täiendamine 1p.OK
 
-   - "koristamine" -> disaini kontroll, failide pakkimine
+   - "koristamine" -> disaini kontroll, failide pakkimine OK
 
 kokku: 3p. SAIME:10.8
 
 **6.  (10.05.2015)**
-   - Põhifunktsionalsus 1p.
+   - Põhifunktsionalsus 1p. OK
 
-   - Automaattestid 1p.
+   - Automaattestid 1p. OK
 
-   - Jõudlustestid 1p.
+   - Jõudlustestid 1p. OK
 
-   - Manuaalne testimine (kliendi ja admini kasutajana) 1p.
+   - Manuaalne testimine (kliendi ja admini kasutajana) 1p. OK
 
-   - Testimise raporti tegemine 1p.
+   - Testimise raporti tegemine 1p. 
 
 kokku: 5p. SAIME:  1.p boonus
 
 **7. (24.05.2015)**
 
-  - Veebilehitsejate tugi 2p.
+  - Veebilehitsejate tugi 2p. OK
 
    - Verifitseerimine 1p.
+   
+   - artiklid.php edasiarendamine  1p. 
+
+   - Google tracking 1p.
+
+  - Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) 
+     1*(1+0.2(4-4)) = 1p.
+
+  - Klient -> admin, admin -> klient ühenduse loomine 
 
 kokku: 3p.
 
