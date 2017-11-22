@@ -1,6 +1,6 @@
 **Mida me tegime**
 
-- moodustasime meeskonna. Liikmed on Anastassia Ivanova, Annett Saarik, Markus Lippus
+- moodustasime meeskonna. Liikmed on Anastassia Ivanova, Markus Lippus
 
 - koodirepositooriumi seadistamine (Github)
 
